@@ -1,0 +1,6 @@
+Web de Boutique aZIBI, lista para publicar
+
+1. Sube el contenido de esta carpeta tal cual (index.html y las carpetas web, datos y lib, juntas).
+2. No funciona abriendo index.html con doble clic: los navegadores bloquean los archivos sueltos. En un servidor sí (GitHub Pages, por ejemplo).
+3. Si la web cambia de dirección, busca "sainside094-coder.github.io" en index.html y cámbiala. Es para la imagen que sale al compartir el enlace.
+4. Fotos, enlaces, teléfono y correo: al principio de web/interfaz.js, en RECURSOS.
